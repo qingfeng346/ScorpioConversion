@@ -26,7 +26,7 @@
     <PackageReference Include="Scorpio.Commons" Version="1.1.25" />
     <PackageReference Include="System.Text.Encoding.CodePages" Version="7.0.0" />
     <PackageReference Include="Tomlyn" Version="0.16.2" />
-    <PackageReference Include="YamlDotNet" Version="13.0.2" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
 </Project>
